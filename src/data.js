@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.45";
-const DATA_DATE = "Nov 28, 2026";
+const VERSION = "v1.46";
+const DATA_DATE = "Nov 29, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -155,7 +155,9 @@ const INDUSTRIES = [
   { id: "self-storage", name: "Self-storage facilities", one: "self-storage facility", top: ["missed-call", "website-chat", "follow-up"],
     pains: ["People call about unit sizes, prices and availability while the manager is out walking units or helping a customer at the counter, and missed callers rent from the next facility down the road", "The same questions about unit sizes, gate hours, climate control, access codes and what fits in a 10x10 come in every day, often after the office has closed", "Monthly rent payments run late, reservation holds expire without a reminder, and move-in customers are rarely asked for a review"] },
   { id: "driving-schools", name: "Driving schools", one: "driving school", top: ["missed-call", "website-chat", "follow-up"],
-    pains: ["Parents and students call to ask about lessons and packages while instructors are out on the road, and unanswered callers book with another school", "The same questions about permit requirements, package options, lesson length, pickup areas and road-test scheduling come in every day, often in the evening", "Lesson reminders, balance-due payments and post-road-test review requests depend on someone remembering to send them"] }
+    pains: ["Parents and students call to ask about lessons and packages while instructors are out on the road, and unanswered callers book with another school", "The same questions about permit requirements, package options, lesson length, pickup areas and road-test scheduling come in every day, often in the evening", "Lesson reminders, balance-due payments and post-road-test review requests depend on someone remembering to send them"] },
+  { id: "gutter-services", name: "Gutter cleaning and installation companies", one: "gutter cleaning and installation business", top: ["missed-call", "quotes", "follow-up"],
+    pains: ["Homeowners call for gutter cleaning or a repair quote while the crew is up on a ladder, and missed callers book whoever answers next, especially in the busy fall season", "Writing up quotes for new gutters, guards and downspouts from measurements and photos eats evenings after a full day on roofs", "Seasonal cleaning customers are never reminded to rebook before spring and fall, unpaid invoices sit for weeks, and happy customers are rarely asked for a review"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
