@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.48";
-const DATA_DATE = "Dec 1, 2026";
+const VERSION = "v1.49";
+const DATA_DATE = "Dec 2, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -161,7 +161,9 @@ const INDUSTRIES = [
   { id: "irrigation", name: "Sprinkler and irrigation companies", one: "sprinkler and irrigation business", top: ["missed-call", "follow-up", "quotes"],
     pains: ["Homeowners call about a broken sprinkler head or a leaking valve while the tech is digging in a yard, and missed callers book whoever picks up first during spring start-up season", "Spring start-ups and fall winterizations are booked by hand every year, and past customers are rarely reminded before the rush fills the schedule", "Quotes for new systems, drip zones and controller upgrades get written late at night, and unpaid service invoices sit for weeks"] },
   { id: "pet-boarding", name: "Pet boarding and doggy daycare businesses", one: "pet boarding and doggy daycare business", top: ["website-chat", "missed-call", "follow-up"],
-    pains: ["Pet owners call to check availability for a trip or a daycare day while staff are out in the play yard, and missed callers book another kennel, especially before holidays", "The same questions about vaccination requirements, temperament evaluations, pricing, drop-off hours and what to pack come in every day, often in the evening", "Holiday boarding reminders, vaccine-record requests, balance-due payments and review requests after a happy stay depend on someone remembering to send them"] }
+    pains: ["Pet owners call to check availability for a trip or a daycare day while staff are out in the play yard, and missed callers book another kennel, especially before holidays", "The same questions about vaccination requirements, temperament evaluations, pricing, drop-off hours and what to pack come in every day, often in the evening", "Holiday boarding reminders, vaccine-record requests, balance-due payments and review requests after a happy stay depend on someone remembering to send them"] },
+  { id: "music-lessons", name: "Music schools and lesson studios", one: "music school or lesson studio", top: ["website-chat", "missed-call", "follow-up"],
+    pains: ["Parents call about lesson openings while every teacher is mid-lesson, and missed callers sign up with another studio", "The same questions about ages, instruments, lesson length, rates and makeup policies come in every evening", "Tuition reminders, recital notices, re-enrollment for the next term and review requests depend on someone remembering to send them"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
