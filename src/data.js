@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.50";
-const DATA_DATE = "Dec 3, 2026";
+const VERSION = "v1.51";
+const DATA_DATE = "Dec 4, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -165,7 +165,9 @@ const INDUSTRIES = [
   { id: "music-lessons", name: "Music schools and lesson studios", one: "music school or lesson studio", top: ["website-chat", "missed-call", "follow-up"],
     pains: ["Parents call about lesson openings while every teacher is mid-lesson, and missed callers sign up with another studio", "The same questions about ages, instruments, lesson length, rates and makeup policies come in every evening", "Tuition reminders, recital notices, re-enrollment for the next term and review requests depend on someone remembering to send them"] },
   { id: "computer-repair", name: "Computer and phone repair shops", one: "computer or phone repair shop", top: ["missed-call", "quotes", "follow-up"],
-    pains: ["Customers call asking whether you can fix a cracked screen or a dead laptop while the tech is at the bench, and missed callers try the next shop", "Every day brings the same questions about price ranges, turnaround times, parts availability and data backup", "Repair-ready pickup notices, unpaid invoices for finished repairs and review requests depend on someone remembering to send them"] }
+    pains: ["Customers call asking whether you can fix a cracked screen or a dead laptop while the tech is at the bench, and missed callers try the next shop", "Every day brings the same questions about price ranges, turnaround times, parts availability and data backup", "Repair-ready pickup notices, unpaid invoices for finished repairs and review requests depend on someone remembering to send them"] },
+  { id: "water-damage", name: "Water damage restoration companies", one: "water damage restoration company", top: ["missed-call", "follow-up", "website-chat"],
+    pains: ["Homeowners call in a panic about a burst pipe or flooded basement, often at night, and if nobody picks up they call the next restoration company on the list", "The same questions about response times, whether insurance covers it, drying time and what to do until the crew arrives come in on every call", "Insurance paperwork follow-ups, unpaid balances after the job and review requests depend on someone remembering to send them"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
