@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.51";
-const DATA_DATE = "Dec 4, 2026";
+const VERSION = "v1.52";
+const DATA_DATE = "Dec 5, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -167,7 +167,9 @@ const INDUSTRIES = [
   { id: "computer-repair", name: "Computer and phone repair shops", one: "computer or phone repair shop", top: ["missed-call", "quotes", "follow-up"],
     pains: ["Customers call asking whether you can fix a cracked screen or a dead laptop while the tech is at the bench, and missed callers try the next shop", "Every day brings the same questions about price ranges, turnaround times, parts availability and data backup", "Repair-ready pickup notices, unpaid invoices for finished repairs and review requests depend on someone remembering to send them"] },
   { id: "water-damage", name: "Water damage restoration companies", one: "water damage restoration company", top: ["missed-call", "follow-up", "website-chat"],
-    pains: ["Homeowners call in a panic about a burst pipe or flooded basement, often at night, and if nobody picks up they call the next restoration company on the list", "The same questions about response times, whether insurance covers it, drying time and what to do until the crew arrives come in on every call", "Insurance paperwork follow-ups, unpaid balances after the job and review requests depend on someone remembering to send them"] }
+    pains: ["Homeowners call in a panic about a burst pipe or flooded basement, often at night, and if nobody picks up they call the next restoration company on the list", "The same questions about response times, whether insurance covers it, drying time and what to do until the crew arrives come in on every call", "Insurance paperwork follow-ups, unpaid balances after the job and review requests depend on someone remembering to send them"] },
+  { id: "bakeries", name: "Bakeries and custom cake shops", one: "bakery or custom cake shop", top: ["website-chat", "quotes", "missed-call"],
+    pains: ["Customers call about a birthday or wedding cake order while everyone is elbow-deep in dough or at the counter, and missed callers order from another bakery", "The same questions about flavors, sizes, lead times, allergens and delivery come in every day, often after closing", "Custom cake quotes, deposit and balance reminders before pickup, and review requests after a big event depend on someone finding time to send them"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
