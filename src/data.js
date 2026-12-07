@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.53";
-const DATA_DATE = "Dec 6, 2026";
+const VERSION = "v1.54";
+const DATA_DATE = "Dec 7, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -171,7 +171,9 @@ const INDUSTRIES = [
   { id: "bakeries", name: "Bakeries and custom cake shops", one: "bakery or custom cake shop", top: ["website-chat", "quotes", "missed-call"],
     pains: ["Customers call about a birthday or wedding cake order while everyone is elbow-deep in dough or at the counter, and missed callers order from another bakery", "The same questions about flavors, sizes, lead times, allergens and delivery come in every day, often after closing", "Custom cake quotes, deposit and balance reminders before pickup, and review requests after a big event depend on someone finding time to send them"] },
   { id: "martial-arts", name: "Martial arts and karate studios", one: "martial arts or karate studio", top: ["website-chat", "missed-call", "follow-up"],
-    pains: ["Parents call about trial classes while the instructor is on the mat teaching, and missed callers sign up at another dojo", "The same questions about class schedules, age groups, uniforms, belt testing and trial lessons come in every evening and weekend", "Following up with trial-class families, tuition and testing-fee reminders, and review requests after belt promotions depend on someone remembering to send them"] }
+    pains: ["Parents call about trial classes while the instructor is on the mat teaching, and missed callers sign up at another dojo", "The same questions about class schedules, age groups, uniforms, belt testing and trial lessons come in every evening and weekend", "Following up with trial-class families, tuition and testing-fee reminders, and review requests after belt promotions depend on someone remembering to send them"] },
+  { id: "tattoo-studios", name: "Tattoo studios", one: "tattoo studio", top: ["website-chat", "missed-call", "follow-up"],
+    pains: ["People call to ask about a design or booking while artists have gloves on mid-session, and missed callers book with another shop", "The same questions about pricing ranges, deposits, age and ID rules, aftercare and walk-in availability come in every night through the website and social messages", "Deposit and appointment reminders, aftercare check-ins, touch-up follow-ups and review requests after a finished piece depend on someone finding time between clients"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
