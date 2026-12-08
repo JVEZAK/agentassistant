@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.54";
-const DATA_DATE = "Dec 7, 2026";
+const VERSION = "v1.55";
+const DATA_DATE = "Dec 8, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -173,7 +173,9 @@ const INDUSTRIES = [
   { id: "martial-arts", name: "Martial arts and karate studios", one: "martial arts or karate studio", top: ["website-chat", "missed-call", "follow-up"],
     pains: ["Parents call about trial classes while the instructor is on the mat teaching, and missed callers sign up at another dojo", "The same questions about class schedules, age groups, uniforms, belt testing and trial lessons come in every evening and weekend", "Following up with trial-class families, tuition and testing-fee reminders, and review requests after belt promotions depend on someone remembering to send them"] },
   { id: "tattoo-studios", name: "Tattoo studios", one: "tattoo studio", top: ["website-chat", "missed-call", "follow-up"],
-    pains: ["People call to ask about a design or booking while artists have gloves on mid-session, and missed callers book with another shop", "The same questions about pricing ranges, deposits, age and ID rules, aftercare and walk-in availability come in every night through the website and social messages", "Deposit and appointment reminders, aftercare check-ins, touch-up follow-ups and review requests after a finished piece depend on someone finding time between clients"] }
+    pains: ["People call to ask about a design or booking while artists have gloves on mid-session, and missed callers book with another shop", "The same questions about pricing ranges, deposits, age and ID rules, aftercare and walk-in availability come in every night through the website and social messages", "Deposit and appointment reminders, aftercare check-ins, touch-up follow-ups and review requests after a finished piece depend on someone finding time between clients"] },
+  { id: "dog-trainers", name: "Dog trainers", one: "dog training business", top: ["missed-call", "website-chat", "follow-up"],
+    pains: ["Owners call about a reactive or new puppy while the trainer is in a session or out on a private lesson, and missed callers book someone else", "The same questions about class schedules, puppy vaccination requirements, board-and-train options and package differences come in every evening", "Class reminders, homework check-ins between sessions, package renewal follow-ups and review requests after graduation depend on someone remembering"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
