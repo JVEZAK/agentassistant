@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.55";
-const DATA_DATE = "Dec 8, 2026";
+const VERSION = "v1.56";
+const DATA_DATE = "Dec 9, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -175,7 +175,9 @@ const INDUSTRIES = [
   { id: "tattoo-studios", name: "Tattoo studios", one: "tattoo studio", top: ["website-chat", "missed-call", "follow-up"],
     pains: ["People call to ask about a design or booking while artists have gloves on mid-session, and missed callers book with another shop", "The same questions about pricing ranges, deposits, age and ID rules, aftercare and walk-in availability come in every night through the website and social messages", "Deposit and appointment reminders, aftercare check-ins, touch-up follow-ups and review requests after a finished piece depend on someone finding time between clients"] },
   { id: "dog-trainers", name: "Dog trainers", one: "dog training business", top: ["missed-call", "website-chat", "follow-up"],
-    pains: ["Owners call about a reactive or new puppy while the trainer is in a session or out on a private lesson, and missed callers book someone else", "The same questions about class schedules, puppy vaccination requirements, board-and-train options and package differences come in every evening", "Class reminders, homework check-ins between sessions, package renewal follow-ups and review requests after graduation depend on someone remembering"] }
+    pains: ["Owners call about a reactive or new puppy while the trainer is in a session or out on a private lesson, and missed callers book someone else", "The same questions about class schedules, puppy vaccination requirements, board-and-train options and package differences come in every evening", "Class reminders, homework check-ins between sessions, package renewal follow-ups and review requests after graduation depend on someone remembering"] },
+  { id: "nail-salons", name: "Nail salons", one: "nail salon", top: ["missed-call", "website-chat", "reviews"],
+    pains: ["Clients call to book or ask about a wait while every technician is mid-manicure, and missed callers walk into the salon down the street", "The same questions about prices for gel, acrylics and dip, how long a fill takes, walk-in availability and parking come in every day through calls, the website and social messages", "Appointment reminders, rebooking nudges when a fill is due and review requests after a great set depend on the front desk remembering between clients"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
