@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.56";
-const DATA_DATE = "Dec 9, 2026";
+const VERSION = "v1.57";
+const DATA_DATE = "Dec 10, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -177,7 +177,9 @@ const INDUSTRIES = [
   { id: "dog-trainers", name: "Dog trainers", one: "dog training business", top: ["missed-call", "website-chat", "follow-up"],
     pains: ["Owners call about a reactive or new puppy while the trainer is in a session or out on a private lesson, and missed callers book someone else", "The same questions about class schedules, puppy vaccination requirements, board-and-train options and package differences come in every evening", "Class reminders, homework check-ins between sessions, package renewal follow-ups and review requests after graduation depend on someone remembering"] },
   { id: "nail-salons", name: "Nail salons", one: "nail salon", top: ["missed-call", "website-chat", "reviews"],
-    pains: ["Clients call to book or ask about a wait while every technician is mid-manicure, and missed callers walk into the salon down the street", "The same questions about prices for gel, acrylics and dip, how long a fill takes, walk-in availability and parking come in every day through calls, the website and social messages", "Appointment reminders, rebooking nudges when a fill is due and review requests after a great set depend on the front desk remembering between clients"] }
+    pains: ["Clients call to book or ask about a wait while every technician is mid-manicure, and missed callers walk into the salon down the street", "The same questions about prices for gel, acrylics and dip, how long a fill takes, walk-in availability and parking come in every day through calls, the website and social messages", "Appointment reminders, rebooking nudges when a fill is due and review requests after a great set depend on the front desk remembering between clients"] },
+  { id: "paving", name: "Paving and asphalt contractors", one: "paving contractor", top: ["missed-call", "quotes", "follow-up"],
+    pains: ["Driveway and parking lot inquiries come in while crews are on a hot-mix job, and callers who reach voicemail ring the next paver on the list", "Writing up quotes for new driveways, resurfacing, sealcoating and crack repair from site measurements and photos eats evenings, and slow quotes lose the job", "Following up on open estimates before the paving season closes, and reminding commercial clients about sealcoating and invoices, slips when every crew is booked"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
