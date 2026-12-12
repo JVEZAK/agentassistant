@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.58";
-const DATA_DATE = "Dec 11, 2026";
+const VERSION = "v1.59";
+const DATA_DATE = "Dec 12, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -181,7 +181,9 @@ const INDUSTRIES = [
   { id: "paving", name: "Paving and asphalt contractors", one: "paving contractor", top: ["missed-call", "quotes", "follow-up"],
     pains: ["Driveway and parking lot inquiries come in while crews are on a hot-mix job, and callers who reach voicemail ring the next paver on the list", "Writing up quotes for new driveways, resurfacing, sealcoating and crack repair from site measurements and photos eats evenings, and slow quotes lose the job", "Following up on open estimates before the paving season closes, and reminding commercial clients about sealcoating and invoices, slips when every crew is booked"] },
   { id: "foundation-repair", name: "Foundation repair and basement waterproofing", one: "foundation repair company", top: ["missed-call", "quotes", "follow-up"],
-    pains: ["Worried homeowners call about wall cracks, sticking doors or a wet basement while the team is on a job site, and a caller who reaches voicemail books the next company's free inspection", "Turning inspection notes, measurements and photos into a clear written estimate for piers, wall anchors, crack injection or drainage takes hours, and a slow estimate gives the homeowner time to shop around", "Big repair estimates often take weeks to decide, so follow-ups on open quotes, real-estate deadline jobs and final invoices slip when crews are booked"] }
+    pains: ["Worried homeowners call about wall cracks, sticking doors or a wet basement while the team is on a job site, and a caller who reaches voicemail books the next company's free inspection", "Turning inspection notes, measurements and photos into a clear written estimate for piers, wall anchors, crack injection or drainage takes hours, and a slow estimate gives the homeowner time to shop around", "Big repair estimates often take weeks to decide, so follow-ups on open quotes, real-estate deadline jobs and final invoices slip when crews are booked"] },
+  { id: "dry-cleaners", name: "Dry cleaners and laundry services", one: "dry cleaner", top: ["website-chat", "reviews", "follow-up"],
+    pains: ["Customers call or message all day asking about hours, prices for suits or wedding dresses, alterations turnaround and pickup or delivery areas, pulling staff away from the counter", "Happy regulars rarely leave reviews, so a newer shop down the street with more stars gets found first in local search", "Finished orders sit uncollected for weeks and reminders to pick up, pay for alterations or renew a delivery plan depend on someone remembering to call"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
