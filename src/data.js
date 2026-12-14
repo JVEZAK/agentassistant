@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.60";
-const DATA_DATE = "Dec 13, 2026";
+const VERSION = "v1.61";
+const DATA_DATE = "Dec 14, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -185,7 +185,9 @@ const INDUSTRIES = [
   { id: "dry-cleaners", name: "Dry cleaners and laundry services", one: "dry cleaner", top: ["website-chat", "reviews", "follow-up"],
     pains: ["Customers call or message all day asking about hours, prices for suits or wedding dresses, alterations turnaround and pickup or delivery areas, pulling staff away from the counter", "Happy regulars rarely leave reviews, so a newer shop down the street with more stars gets found first in local search", "Finished orders sit uncollected for weeks and reminders to pick up, pay for alterations or renew a delivery plan depend on someone remembering to call"] },
   { id: "party-rentals", name: "Party and event rental companies", one: "party rental company", top: ["missed-call", "quotes", "website-chat"],
-    pains: ["Parents and event planners call about bounce houses, tents, tables and chairs on weekends while the crew is out setting up, and a caller who reaches voicemail books whoever answers first", "Building a quote for a tent, linens, lighting and delivery for a specific date and address means checking inventory, distance and setup time, and slow quotes lose peak-season dates", "The same questions about availability, delivery areas, setup space, weather policies and deposits come in by message every evening, and unpaid balances and return reminders depend on someone remembering to follow up"] }
+    pains: ["Parents and event planners call about bounce houses, tents, tables and chairs on weekends while the crew is out setting up, and a caller who reaches voicemail books whoever answers first", "Building a quote for a tent, linens, lighting and delivery for a specific date and address means checking inventory, distance and setup time, and slow quotes lose peak-season dates", "The same questions about availability, delivery areas, setup space, weather policies and deposits come in by message every evening, and unpaid balances and return reminders depend on someone remembering to follow up"] },
+  { id: "barbershops", name: "Barbershops", one: "barbershop", top: ["missed-call", "reviews", "follow-up"],
+    pains: ["Clients call to book a cut or ask about the wait while every barber has someone in the chair, and a missed caller books at the shop down the street", "The same questions about walk-ins, wait times, prices for cuts, fades and beard trims, kids' cuts and hours come in by phone, text and social messages all day", "Reminders before appointments, rebooking nudges when a regular is due for a cut and review requests after a fresh fade depend on someone remembering between clients"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
