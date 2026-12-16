@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.62";
-const DATA_DATE = "Dec 15, 2026";
+const VERSION = "v1.63";
+const DATA_DATE = "Dec 16, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -189,7 +189,9 @@ const INDUSTRIES = [
   { id: "barbershops", name: "Barbershops", one: "barbershop", top: ["missed-call", "reviews", "follow-up"],
     pains: ["Clients call to book a cut or ask about the wait while every barber has someone in the chair, and a missed caller books at the shop down the street", "The same questions about walk-ins, wait times, prices for cuts, fades and beard trims, kids' cuts and hours come in by phone, text and social messages all day", "Reminders before appointments, rebooking nudges when a regular is due for a cut and review requests after a fresh fade depend on someone remembering between clients"] },
   { id: "interior-designers", name: "Interior designers", one: "interior designer", top: ["website-chat", "quotes", "follow-up"],
-    pains: ["Prospective clients message about styles, room sizes, whether you take on single rooms or whole homes and how fees work, and answering each inquiry between site visits and showroom trips eats the day", "Turning a first consultation into a written proposal with scope, design fees and a rough furnishing budget takes hours, and a proposal that arrives a week later often loses to a faster designer", "Following up on unsigned proposals, reminding clients about pending selections and deposits and chasing final invoices after installation all depend on someone remembering"] }
+    pains: ["Prospective clients message about styles, room sizes, whether you take on single rooms or whole homes and how fees work, and answering each inquiry between site visits and showroom trips eats the day", "Turning a first consultation into a written proposal with scope, design fees and a rough furnishing budget takes hours, and a proposal that arrives a week later often loses to a faster designer", "Following up on unsigned proposals, reminding clients about pending selections and deposits and chasing final invoices after installation all depend on someone remembering"] },
+  { id: "mobile-mechanics", name: "Mobile mechanics", one: "mobile mechanic business", top: ["missed-call", "quotes", "follow-up"],
+    pains: ["Customers call while you are under a car in someone's driveway with greasy hands, and a missed caller with a dead battery or a no-start just calls the next mechanic on the list", "Every caller wants a price for brakes, a starter or a diagnostic before you have seen the car, and writing up parts, labor and the trip out for each one eats the evening", "Reminding customers about the appointment window, following up on declined repairs you spotted and chasing payment for finished jobs all depend on someone remembering between calls"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
