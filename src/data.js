@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.63";
-const DATA_DATE = "Dec 16, 2026";
+const VERSION = "v1.64";
+const DATA_DATE = "Dec 17, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -191,7 +191,9 @@ const INDUSTRIES = [
   { id: "interior-designers", name: "Interior designers", one: "interior designer", top: ["website-chat", "quotes", "follow-up"],
     pains: ["Prospective clients message about styles, room sizes, whether you take on single rooms or whole homes and how fees work, and answering each inquiry between site visits and showroom trips eats the day", "Turning a first consultation into a written proposal with scope, design fees and a rough furnishing budget takes hours, and a proposal that arrives a week later often loses to a faster designer", "Following up on unsigned proposals, reminding clients about pending selections and deposits and chasing final invoices after installation all depend on someone remembering"] },
   { id: "mobile-mechanics", name: "Mobile mechanics", one: "mobile mechanic business", top: ["missed-call", "quotes", "follow-up"],
-    pains: ["Customers call while you are under a car in someone's driveway with greasy hands, and a missed caller with a dead battery or a no-start just calls the next mechanic on the list", "Every caller wants a price for brakes, a starter or a diagnostic before you have seen the car, and writing up parts, labor and the trip out for each one eats the evening", "Reminding customers about the appointment window, following up on declined repairs you spotted and chasing payment for finished jobs all depend on someone remembering between calls"] }
+    pains: ["Customers call while you are under a car in someone's driveway with greasy hands, and a missed caller with a dead battery or a no-start just calls the next mechanic on the list", "Every caller wants a price for brakes, a starter or a diagnostic before you have seen the car, and writing up parts, labor and the trip out for each one eats the evening", "Reminding customers about the appointment window, following up on declined repairs you spotted and chasing payment for finished jobs all depend on someone remembering between calls"] },
+  { id: "wedding-planners", name: "Wedding planners", one: "wedding planning business", top: ["website-chat", "quotes", "follow-up"],
+    pains: ["Couples message late at night and on weekends about your availability for their date, which packages you offer and whether you do full planning or day-of coordination, and answering each inquiry while you are running someone else's wedding means slow replies", "Turning a discovery call into a written proposal with the right package, timeline and add-ons takes hours, and couples who are comparing several planners often book whoever sends theirs first", "Following up on unsigned proposals, reminding couples about payment milestones and vendor deadlines and asking for a review after the big day all depend on someone remembering during busy season"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
