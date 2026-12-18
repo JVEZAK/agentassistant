@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.64";
-const DATA_DATE = "Dec 17, 2026";
+const VERSION = "v1.65";
+const DATA_DATE = "Dec 18, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -193,7 +193,9 @@ const INDUSTRIES = [
   { id: "mobile-mechanics", name: "Mobile mechanics", one: "mobile mechanic business", top: ["missed-call", "quotes", "follow-up"],
     pains: ["Customers call while you are under a car in someone's driveway with greasy hands, and a missed caller with a dead battery or a no-start just calls the next mechanic on the list", "Every caller wants a price for brakes, a starter or a diagnostic before you have seen the car, and writing up parts, labor and the trip out for each one eats the evening", "Reminding customers about the appointment window, following up on declined repairs you spotted and chasing payment for finished jobs all depend on someone remembering between calls"] },
   { id: "wedding-planners", name: "Wedding planners", one: "wedding planning business", top: ["website-chat", "quotes", "follow-up"],
-    pains: ["Couples message late at night and on weekends about your availability for their date, which packages you offer and whether you do full planning or day-of coordination, and answering each inquiry while you are running someone else's wedding means slow replies", "Turning a discovery call into a written proposal with the right package, timeline and add-ons takes hours, and couples who are comparing several planners often book whoever sends theirs first", "Following up on unsigned proposals, reminding couples about payment milestones and vendor deadlines and asking for a review after the big day all depend on someone remembering during busy season"] }
+    pains: ["Couples message late at night and on weekends about your availability for their date, which packages you offer and whether you do full planning or day-of coordination, and answering each inquiry while you are running someone else's wedding means slow replies", "Turning a discovery call into a written proposal with the right package, timeline and add-ons takes hours, and couples who are comparing several planners often book whoever sends theirs first", "Following up on unsigned proposals, reminding couples about payment milestones and vendor deadlines and asking for a review after the big day all depend on someone remembering during busy season"] },
+  { id: "mortgage-brokers", name: "Mortgage brokers", one: "mortgage brokerage", top: ["missed-call", "website-chat", "follow-up"],
+    pains: ["Buyers call about rates and pre-approvals while you are on the phone with a lender or at a closing, and a borrower who reaches voicemail often just calls the next broker they found", "Website visitors ask the same questions about down payments, credit requirements and which documents to gather, and many leave at night without ever filling in the contact form", "Chasing missing pay stubs and bank statements, checking in with pre-approved buyers who are still house hunting and reconnecting with past clients when refinancing makes sense all depend on someone remembering between files"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
