@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.4 · Oct 18, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.66";
-const DATA_DATE = "Dec 19, 2026";
+const VERSION = "v1.67";
+const DATA_DATE = "Dec 20, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -197,7 +197,9 @@ const INDUSTRIES = [
   { id: "mortgage-brokers", name: "Mortgage brokers", one: "mortgage brokerage", top: ["missed-call", "website-chat", "follow-up"],
     pains: ["Buyers call about rates and pre-approvals while you are on the phone with a lender or at a closing, and a borrower who reaches voicemail often just calls the next broker they found", "Website visitors ask the same questions about down payments, credit requirements and which documents to gather, and many leave at night without ever filling in the contact form", "Chasing missing pay stubs and bank statements, checking in with pre-approved buyers who are still house hunting and reconnecting with past clients when refinancing makes sense all depend on someone remembering between files"] },
   { id: "duct-cleaning", name: "Air duct cleaning companies", one: "air duct cleaning business", top: ["missed-call", "website-chat", "follow-up"],
-    pains: ["Homeowners call to ask about pricing and availability while your crew is up in an attic or running the vacuum truck, and a caller who reaches voicemail often books whoever answers next", "Website visitors ask the same questions about how long a cleaning takes, whether dryer vents are included and how often ducts should be cleaned, then leave without asking for a quote", "Past customers who would happily book again in a year or two rarely get a reminder, and quotes for bigger whole-home jobs go quiet when nobody follows up"] }
+    pains: ["Homeowners call to ask about pricing and availability while your crew is up in an attic or running the vacuum truck, and a caller who reaches voicemail often books whoever answers next", "Website visitors ask the same questions about how long a cleaning takes, whether dryer vents are included and how often ducts should be cleaned, then leave without asking for a quote", "Past customers who would happily book again in a year or two rarely get a reminder, and quotes for bigger whole-home jobs go quiet when nobody follows up"] },
+  { id: "travel-agencies", name: "Travel agencies", one: "travel agency", top: ["website-chat", "missed-call", "follow-up"],
+    pains: ["Travelers call about trip ideas and availability while you are on hold with a supplier or meeting another client, and a caller who reaches voicemail often books online instead", "Website visitors ask the same questions about passports, travel insurance, deposits and the best time to visit, usually in the evening when the office is closed", "Final payment due dates, missing traveler documents and quotes for honeymoons or group trips that went quiet all depend on someone remembering to follow up"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
