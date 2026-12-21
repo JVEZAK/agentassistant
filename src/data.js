@@ -1,7 +1,7 @@
-// Agent Assistant site data — v1.4 · Oct 18, 2026
+// Agent Assistant site data — v1.68 · Dec 21, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.67";
-const DATA_DATE = "Dec 20, 2026";
+const VERSION = "v1.68";
+const DATA_DATE = "Dec 21, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -15,10 +15,10 @@ const AGENTS = [
     what: "A chat box on your website that answers customer questions in your words, day or night, and collects name, phone and job details for you.",
     steps: ["A visitor asks a question on your website at 10 pm.", "The assistant answers from your own FAQ, prices and policies.", "If they're interested, it collects their contact details and what they need.", "The lead lands in your inbox or phone, ready for you to call back."],
     needs: ["Access to add a small code snippet to your website", "Your FAQs, services and policies", "Where you want leads sent (email or text)"] },
-  { id: "reviews", noun: "automatic review requests", name: "Review request assistant", short: "More 5-star Google reviews on autopilot",
+  { id: "reviews", noun: "automatic review requests", name: "Review request assistant", short: "More Google reviews on autopilot",
     pains: ["reviews"], hours: [1, 3],
-    what: "After each finished job or visit, it sends a polite, well-timed text asking happy customers for a Google review, and flags unhappy ones to you privately first.",
-    steps: ["You mark a job done (or it's logged in your booking or invoicing tool).", "The customer gets a short thank-you text with a one-tap review link.", "If they reply with a problem, you're alerted so you can fix it before they post.", "A gentle reminder goes out once if they don't respond."],
+    what: "After each finished job or visit, it sends a polite, well-timed text asking every customer for an honest Google review, and alerts you if someone replies with a problem.",
+    steps: ["You mark a job done (or it's logged in your booking or invoicing tool).", "The customer gets a short thank-you text with a one-tap review link.", "If they reply with a problem, you're alerted right away so you can make it right.", "A gentle reminder goes out once if they don't respond."],
     needs: ["Your Google Business Profile review link", "A way to know when a job is done (booking tool, invoice tool, or a quick text from you)"] },
   { id: "quotes", noun: "quote drafting", name: "Quote and estimate drafter", short: "Turn job notes into a quote in minutes",
     pains: ["quotes", "paperwork"], hours: [2, 6],
