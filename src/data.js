@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.68 · Dec 21, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.69";
-const DATA_DATE = "Dec 22, 2026";
+const VERSION = "v1.70";
+const DATA_DATE = "Dec 23, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -201,7 +201,9 @@ const INDUSTRIES = [
   { id: "travel-agencies", name: "Travel agencies", one: "travel agency", top: ["website-chat", "missed-call", "follow-up"],
     pains: ["Travelers call about trip ideas and availability while you are on hold with a supplier or meeting another client, and a caller who reaches voicemail often books online instead", "Website visitors ask the same questions about passports, travel insurance, deposits and the best time to visit, usually in the evening when the office is closed", "Final payment due dates, missing traveler documents and quotes for honeymoons or group trips that went quiet all depend on someone remembering to follow up"] },
   { id: "yoga-studios", name: "Yoga and pilates studios", one: "yoga or pilates studio", top: ["website-chat", "missed-call", "follow-up"],
-    pains: ["People call about intro offers, private sessions or reformer availability while the instructor is teaching a class, and a caller who reaches voicemail often tries another studio", "The same questions about beginner classes, what to bring, mat or equipment rentals, class packs versus memberships and the cancellation policy come in every evening through the website and social messages", "Following up with intro-offer students before their trial ends, reminders about expiring class packs and membership renewals, and review requests after a great first month depend on someone remembering between classes"] }
+    pains: ["People call about intro offers, private sessions or reformer availability while the instructor is teaching a class, and a caller who reaches voicemail often tries another studio", "The same questions about beginner classes, what to bring, mat or equipment rentals, class packs versus memberships and the cancellation policy come in every evening through the website and social messages", "Following up with intro-offer students before their trial ends, reminders about expiring class packs and membership renewals, and review requests after a great first month depend on someone remembering between classes"] },
+  { id: "countertops", name: "Countertop fabricators and installers", one: "countertop fabrication and installation business", top: ["quotes", "missed-call", "follow-up"],
+    pains: ["Homeowners and contractors call for pricing while you are templating a kitchen or running the saw, and a caller who reaches voicemail often moves on to the next shop on the list", "Turning measurements, slab choice, edge profiles, sink cutouts and backsplash into a written estimate takes time every evening, and buyers comparing several shops often go with whoever sends theirs first", "Quotes for whole-kitchen jobs go quiet, customers forget to pick a slab or confirm the install date, and nobody asks for a review once the job looks great"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
