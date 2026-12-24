@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.68 · Dec 21, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.70";
-const DATA_DATE = "Dec 23, 2026";
+const VERSION = "v1.71";
+const DATA_DATE = "Dec 24, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -203,7 +203,9 @@ const INDUSTRIES = [
   { id: "yoga-studios", name: "Yoga and pilates studios", one: "yoga or pilates studio", top: ["website-chat", "missed-call", "follow-up"],
     pains: ["People call about intro offers, private sessions or reformer availability while the instructor is teaching a class, and a caller who reaches voicemail often tries another studio", "The same questions about beginner classes, what to bring, mat or equipment rentals, class packs versus memberships and the cancellation policy come in every evening through the website and social messages", "Following up with intro-offer students before their trial ends, reminders about expiring class packs and membership renewals, and review requests after a great first month depend on someone remembering between classes"] },
   { id: "countertops", name: "Countertop fabricators and installers", one: "countertop fabrication and installation business", top: ["quotes", "missed-call", "follow-up"],
-    pains: ["Homeowners and contractors call for pricing while you are templating a kitchen or running the saw, and a caller who reaches voicemail often moves on to the next shop on the list", "Turning measurements, slab choice, edge profiles, sink cutouts and backsplash into a written estimate takes time every evening, and buyers comparing several shops often go with whoever sends theirs first", "Quotes for whole-kitchen jobs go quiet, customers forget to pick a slab or confirm the install date, and nobody asks for a review once the job looks great"] }
+    pains: ["Homeowners and contractors call for pricing while you are templating a kitchen or running the saw, and a caller who reaches voicemail often moves on to the next shop on the list", "Turning measurements, slab choice, edge profiles, sink cutouts and backsplash into a written estimate takes time every evening, and buyers comparing several shops often go with whoever sends theirs first", "Quotes for whole-kitchen jobs go quiet, customers forget to pick a slab or confirm the install date, and nobody asks for a review once the job looks great"] },
+  { id: "windows-doors", name: "Window and door installers", one: "window and door installation business", top: ["missed-call", "quotes", "follow-up"],
+    pains: ["Homeowners call about replacement windows, patio doors or a drafty entry door while your crew is on a ladder or tearing out an old frame, and a caller who reaches voicemail often books the next installer for a free estimate", "Turning measurements, window styles, glass options, trim and disposal into a written quote takes time every evening, and homeowners collecting several estimates often choose whoever sends theirs first", "Quotes for whole-house window projects go quiet, customers wait weeks for custom orders without an update on when install day is, and nobody asks for a review after the job"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
