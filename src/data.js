@@ -1,7 +1,7 @@
-// Agent Assistant site data — v1.68 · Dec 21, 2026
+// Agent Assistant site data — v1.74 · Dec 27, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.73";
-const DATA_DATE = "Dec 26, 2026";
+const VERSION = "v1.74";
+const DATA_DATE = "Dec 27, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -209,7 +209,9 @@ const INDUSTRIES = [
   { id: "dumpster-rentals", name: "Dumpster rental companies", one: "dumpster rental business", top: ["missed-call", "website-chat", "quotes"],
     pains: ["Contractors and homeowners call to book a roll-off for a cleanout or remodel while your driver is out dropping or hauling a container, and a caller who reaches voicemail usually rents from the next company on the list", "The same questions about container sizes, rental length, weight limits, what can't go in the dumpster and whether it fits in the driveway come in all day by phone and website", "Pricing out each request by size, days, tonnage and delivery distance takes time, and rentals that run long or overage charges get billed late without a polite reminder to pay or schedule the pickup"] },
   { id: "auto-body", name: "Auto body and collision repair shops", one: "auto body or collision repair shop", top: ["missed-call", "quotes", "follow-up"],
-    pains: ["Drivers call right after an accident while your techs are sanding, welding or in the paint booth, and a caller who reaches voicemail often goes to the next shop on the insurer's list", "Every estimate means reviewing photos, listing parts and labor and writing it up for both the customer and the insurance adjuster, and estimates go quiet without a follow-up", "Customers call again and again for repair status, and deductibles or unpaid balances get chased by hand after the car goes home"] }
+    pains: ["Drivers call right after an accident while your techs are sanding, welding or in the paint booth, and a caller who reaches voicemail often goes to the next shop on the insurer's list", "Every estimate means reviewing photos, listing parts and labor and writing it up for both the customer and the insurance adjuster, and estimates go quiet without a follow-up", "Customers call again and again for repair status, and deductibles or unpaid balances get chased by hand after the car goes home"] },
+  { id: "sign-shops", name: "Sign shops and print shops", one: "sign or print shop", top: ["quotes", "website-chat", "follow-up"],
+    pains: ["Quote requests arrive by phone, email and web form with missing sizes, materials, quantities or artwork, so each one needs a round of back-and-forth before you can price it", "Customers ask the same questions about file formats, proof approvals, turnaround times and installation, often while you are at the press or out on an install", "Proofs wait for approval, quotes go quiet without a follow-up, and pickup reminders and unpaid invoices get chased by hand"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
