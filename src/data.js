@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.74 · Dec 27, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.74";
-const DATA_DATE = "Dec 27, 2026";
+const VERSION = "v1.75";
+const DATA_DATE = "Dec 28, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -211,7 +211,9 @@ const INDUSTRIES = [
   { id: "auto-body", name: "Auto body and collision repair shops", one: "auto body or collision repair shop", top: ["missed-call", "quotes", "follow-up"],
     pains: ["Drivers call right after an accident while your techs are sanding, welding or in the paint booth, and a caller who reaches voicemail often goes to the next shop on the insurer's list", "Every estimate means reviewing photos, listing parts and labor and writing it up for both the customer and the insurance adjuster, and estimates go quiet without a follow-up", "Customers call again and again for repair status, and deductibles or unpaid balances get chased by hand after the car goes home"] },
   { id: "sign-shops", name: "Sign shops and print shops", one: "sign or print shop", top: ["quotes", "website-chat", "follow-up"],
-    pains: ["Quote requests arrive by phone, email and web form with missing sizes, materials, quantities or artwork, so each one needs a round of back-and-forth before you can price it", "Customers ask the same questions about file formats, proof approvals, turnaround times and installation, often while you are at the press or out on an install", "Proofs wait for approval, quotes go quiet without a follow-up, and pickup reminders and unpaid invoices get chased by hand"] }
+    pains: ["Quote requests arrive by phone, email and web form with missing sizes, materials, quantities or artwork, so each one needs a round of back-and-forth before you can price it", "Customers ask the same questions about file formats, proof approvals, turnaround times and installation, often while you are at the press or out on an install", "Proofs wait for approval, quotes go quiet without a follow-up, and pickup reminders and unpaid invoices get chased by hand"] },
+  { id: "auto-glass", name: "Auto glass repair and windshield replacement shops", one: "auto glass or windshield shop", top: ["missed-call", "quotes", "reviews"],
+    pains: ["Drivers call about a chipped or cracked windshield while your techs are out on mobile jobs or setting glass in the bay, and a caller who reaches voicemail often books the next shop", "Every quote means looking up the year, make, model and features like sensors or heated glass, and checking whether insurance will cover it, so quotes take time and go quiet without a follow-up", "Happy customers drive away without leaving a review, and reminders about cure times, sensor calibration or unpaid balances get handled by hand"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
