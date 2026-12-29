@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.74 · Dec 27, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.75";
-const DATA_DATE = "Dec 28, 2026";
+const VERSION = "v1.76";
+const DATA_DATE = "Dec 29, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -213,7 +213,9 @@ const INDUSTRIES = [
   { id: "sign-shops", name: "Sign shops and print shops", one: "sign or print shop", top: ["quotes", "website-chat", "follow-up"],
     pains: ["Quote requests arrive by phone, email and web form with missing sizes, materials, quantities or artwork, so each one needs a round of back-and-forth before you can price it", "Customers ask the same questions about file formats, proof approvals, turnaround times and installation, often while you are at the press or out on an install", "Proofs wait for approval, quotes go quiet without a follow-up, and pickup reminders and unpaid invoices get chased by hand"] },
   { id: "auto-glass", name: "Auto glass repair and windshield replacement shops", one: "auto glass or windshield shop", top: ["missed-call", "quotes", "reviews"],
-    pains: ["Drivers call about a chipped or cracked windshield while your techs are out on mobile jobs or setting glass in the bay, and a caller who reaches voicemail often books the next shop", "Every quote means looking up the year, make, model and features like sensors or heated glass, and checking whether insurance will cover it, so quotes take time and go quiet without a follow-up", "Happy customers drive away without leaving a review, and reminders about cure times, sensor calibration or unpaid balances get handled by hand"] }
+    pains: ["Drivers call about a chipped or cracked windshield while your techs are out on mobile jobs or setting glass in the bay, and a caller who reaches voicemail often books the next shop", "Every quote means looking up the year, make, model and features like sensors or heated glass, and checking whether insurance will cover it, so quotes take time and go quiet without a follow-up", "Happy customers drive away without leaving a review, and reminders about cure times, sensor calibration or unpaid balances get handled by hand"] },
+  { id: "bike-shops", name: "Bike shops and bicycle repair shops", one: "bike shop or bicycle repair shop", top: ["missed-call", "follow-up", "reviews"],
+    pains: ["Riders call to ask about tune-ups, flat repairs or whether a bike is in stock while you are on the floor with a customer or in the repair stand, and a caller who reaches voicemail often tries another shop", "Repair estimates for worn drivetrains, brakes or e-bike parts wait on approval, and finished bikes sit in the shop when owners miss the pick-up call", "Happy riders leave without posting a review, and reminders about seasonal tune-ups, special-order parts or unpaid repair balances get sent by hand, if at all"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
