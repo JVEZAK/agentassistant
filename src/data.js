@@ -1,7 +1,7 @@
-// Agent Assistant site data — v1.74 · Dec 27, 2026
+// Agent Assistant site data — v1.78 · Dec 31, 2026
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.77";
-const DATA_DATE = "Dec 30, 2026";
+const VERSION = "v1.78";
+const DATA_DATE = "Dec 31, 2026";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -217,7 +217,9 @@ const INDUSTRIES = [
   { id: "bike-shops", name: "Bike shops and bicycle repair shops", one: "bike shop or bicycle repair shop", top: ["missed-call", "follow-up", "reviews"],
     pains: ["Riders call to ask about tune-ups, flat repairs or whether a bike is in stock while you are on the floor with a customer or in the repair stand, and a caller who reaches voicemail often tries another shop", "Repair estimates for worn drivetrains, brakes or e-bike parts wait on approval, and finished bikes sit in the shop when owners miss the pick-up call", "Happy riders leave without posting a review, and reminders about seasonal tune-ups, special-order parts or unpaid repair balances get sent by hand, if at all"] },
   { id: "boat-repair", name: "Boat repair and marine service shops", one: "boat repair or marine service shop", top: ["missed-call", "quotes", "follow-up"],
-    pains: ["Boat owners call about engine trouble, winterizing or spring commissioning while you are under a hull or out on a sea trial, and a caller who reaches voicemail often books another yard", "Repair estimates for outboards, sterndrives, gelcoat or electrical work take time to write up and wait on owner approval, so boats sit in the yard longer than they need to", "Reminders about seasonal service, storage pick-up dates and unpaid repair balances get sent by hand, and happy owners leave without posting a review"] }
+    pains: ["Boat owners call about engine trouble, winterizing or spring commissioning while you are under a hull or out on a sea trial, and a caller who reaches voicemail often books another yard", "Repair estimates for outboards, sterndrives, gelcoat or electrical work take time to write up and wait on owner approval, so boats sit in the yard longer than they need to", "Reminders about seasonal service, storage pick-up dates and unpaid repair balances get sent by hand, and happy owners leave without posting a review"] },
+  { id: "dance-studios", name: "Dance studios and dance schools", one: "dance studio", top: ["website-chat", "missed-call", "follow-up"],
+    pains: ["Parents call about class openings or a trial class while every instructor is teaching, and missed callers enroll at another studio", "The same questions about age groups, class levels, dress code, tuition, costume fees and recital dates come in every evening and during registration season", "Tuition and costume-fee reminders, recital and schedule notices, re-enrollment for the next season and review requests depend on someone remembering to send them"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
