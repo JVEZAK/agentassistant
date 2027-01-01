@@ -1,7 +1,7 @@
-// Agent Assistant site data — v1.78 · Dec 31, 2026
+// Agent Assistant site data — v1.79 · Jan 1, 2027
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.78";
-const DATA_DATE = "Dec 31, 2026";
+const VERSION = "v1.79";
+const DATA_DATE = "Jan 1, 2027";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -219,7 +219,9 @@ const INDUSTRIES = [
   { id: "boat-repair", name: "Boat repair and marine service shops", one: "boat repair or marine service shop", top: ["missed-call", "quotes", "follow-up"],
     pains: ["Boat owners call about engine trouble, winterizing or spring commissioning while you are under a hull or out on a sea trial, and a caller who reaches voicemail often books another yard", "Repair estimates for outboards, sterndrives, gelcoat or electrical work take time to write up and wait on owner approval, so boats sit in the yard longer than they need to", "Reminders about seasonal service, storage pick-up dates and unpaid repair balances get sent by hand, and happy owners leave without posting a review"] },
   { id: "dance-studios", name: "Dance studios and dance schools", one: "dance studio", top: ["website-chat", "missed-call", "follow-up"],
-    pains: ["Parents call about class openings or a trial class while every instructor is teaching, and missed callers enroll at another studio", "The same questions about age groups, class levels, dress code, tuition, costume fees and recital dates come in every evening and during registration season", "Tuition and costume-fee reminders, recital and schedule notices, re-enrollment for the next season and review requests depend on someone remembering to send them"] }
+    pains: ["Parents call about class openings or a trial class while every instructor is teaching, and missed callers enroll at another studio", "The same questions about age groups, class levels, dress code, tuition, costume fees and recital dates come in every evening and during registration season", "Tuition and costume-fee reminders, recital and schedule notices, re-enrollment for the next season and review requests depend on someone remembering to send them"] },
+  { id: "insulation", name: "Insulation contractors", one: "insulation contractor", top: ["missed-call", "quotes", "follow-up"],
+    pains: ["Homeowners call about drafty rooms, high heating bills or attic insulation while your crew is in a crawlspace or blowing in an attic, and a caller who reaches voicemail often calls the next contractor", "Estimates for attic, wall, crawlspace or spray-foam jobs take time to write up after each assessment, and homeowners who are comparing bids go quiet without a follow-up", "Reminders about scheduled install dates, unpaid balances and rebate or inspection paperwork get sent by hand, and happy customers are rarely asked for a review"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };

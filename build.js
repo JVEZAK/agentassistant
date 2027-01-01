@@ -1,4 +1,4 @@
-// Agent Assistant static site builder — v1.78
+// Agent Assistant static site builder — v1.79
 // Usage: node build.js  → writes dist/. SITE controls canonicals, sitemap and llms.txt.
 const fs = require("fs");
 const path = require("path");
