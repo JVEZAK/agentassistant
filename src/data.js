@@ -1,7 +1,7 @@
 // Agent Assistant site data — v1.79 · Jan 1, 2027
 // Plain-English AI agents for small businesses. Time-saved figures are clearly labeled estimates.
-const VERSION = "v1.79";
-const DATA_DATE = "Jan 1, 2027";
+const VERSION = "v1.80";
+const DATA_DATE = "Jan 2, 2027";
 
 // Agents we set up. hours = estimated hours saved per week for a typical small business (shown as an estimate).
 const AGENTS = [
@@ -221,7 +221,9 @@ const INDUSTRIES = [
   { id: "dance-studios", name: "Dance studios and dance schools", one: "dance studio", top: ["website-chat", "missed-call", "follow-up"],
     pains: ["Parents call about class openings or a trial class while every instructor is teaching, and missed callers enroll at another studio", "The same questions about age groups, class levels, dress code, tuition, costume fees and recital dates come in every evening and during registration season", "Tuition and costume-fee reminders, recital and schedule notices, re-enrollment for the next season and review requests depend on someone remembering to send them"] },
   { id: "insulation", name: "Insulation contractors", one: "insulation contractor", top: ["missed-call", "quotes", "follow-up"],
-    pains: ["Homeowners call about drafty rooms, high heating bills or attic insulation while your crew is in a crawlspace or blowing in an attic, and a caller who reaches voicemail often calls the next contractor", "Estimates for attic, wall, crawlspace or spray-foam jobs take time to write up after each assessment, and homeowners who are comparing bids go quiet without a follow-up", "Reminders about scheduled install dates, unpaid balances and rebate or inspection paperwork get sent by hand, and happy customers are rarely asked for a review"] }
+    pains: ["Homeowners call about drafty rooms, high heating bills or attic insulation while your crew is in a crawlspace or blowing in an attic, and a caller who reaches voicemail often calls the next contractor", "Estimates for attic, wall, crawlspace or spray-foam jobs take time to write up after each assessment, and homeowners who are comparing bids go quiet without a follow-up", "Reminders about scheduled install dates, unpaid balances and rebate or inspection paperwork get sent by hand, and happy customers are rarely asked for a review"] },
+  { id: "deck-builders", name: "Deck builders", one: "deck builder", top: ["missed-call", "quotes", "follow-up"],
+    pains: ["Homeowners call about a new deck, a rebuild or a rotting railing while you're on a job site with a saw running, and a caller who reaches voicemail often calls the next builder", "Estimates for decks, porches and pergolas take time to write up after each site visit, with material and size options, and homeowners who are comparing bids go quiet without a follow-up", "Reminders about deposits, permit and material dates, build schedules and final payments get sent by hand, and happy customers are rarely asked for a review with photos of the finished deck"] }
 ];
 
 const D = { VERSION, DATA_DATE, AGENTS, PAINS, INDUSTRIES };
